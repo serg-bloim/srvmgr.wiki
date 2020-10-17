@@ -8,6 +8,7 @@ if unit->ptr1C4->byte9 == 2 - > unit->dword54 = 13
 Spell autoattack:
 
 unit->ptr1C4->byte9 = 2 at 005AA7DF
+
 Stacktrace
 ```
 a2server.exe+1AAADD  - 03F39F98,03F3B5B8,0018FB24,a2server.exe+1A9FC5,...
